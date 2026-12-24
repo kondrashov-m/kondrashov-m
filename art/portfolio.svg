@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="46" viewBox="0 0 178 46">
+<defs><linearGradient id="night" x2="1" y2=".5"><stop stop-color="#183a57"/><stop offset="1" stop-color="#102237"/></linearGradient></defs>
+<rect x=".6" y=".6" width="176.8" height="44.8" rx="12" stroke="#427595" stroke-width="1.2" fill="url(#night)"/>
+<g transform="translate(14 12) scale(.9)" stroke="#88dfff" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="6" width="22" height="15" rx="3"/><path d="M8 6V3h8v3M1 11q11 6 22 0M12 13v3"/></g>
+<text x="46" y="28.5" fill="#f3faff" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600">Портфолио</text>
+<path d="M151 27l9-9m-8 0h8v8" fill="none" stroke="#94bfd7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

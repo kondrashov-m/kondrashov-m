@@ -1,7 +1,7 @@
-name: ???????? ?????? ???????
+name: Обновить активность профиля
 on:
   schedule:
-    - cron: '23 6 * * 1'
+    - cron: '23 3 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,12 +11,12 @@ jobs:
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
-      - name: ????????? ?????? ?? 52 ??????
+      - name: Обновить недельные показатели в README
         run: |
           python3 calendar_art.py
-          git add art/activity-light.svg art/activity-dark.svg
+          git add README.md
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m '???????? ?????? ?????????? ?? 52 ??????'
+          git commit -m 'Обновить активность профиля за 52 недели'
           git push
