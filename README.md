@@ -7,10 +7,10 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://pagesmi.kondrashov-m.ru/"><img src="art/pages.jpg" width="100%" alt="Главная страница PagesMi"></a>
-<br><br><a href="https://pagesmi.kondrashov-m.ru/"><b>PagesMi ↗</b></a><br>
-Собрать страницу из блоков и выгрузить HTML.<br><br>
-<a href="https://github.com/kondrashov-m/pagesmi-course-project/tree/v2">Код конструктора</a>
+<div align="center"><a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><img src="https://raw.githubusercontent.com/kondrashov-m/kondrashov-m_official_site/main/images/project4.webp" width="83%" alt="Макеты страниц портала A Plague Tale"></a></div>
+<br><a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><b>Портал A Plague Tale ↗</b></a><br>
+Дизайн сайта об игре с разделами о сюжете, галереей и форумом.<br><br>
+<a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f">Открыть макет в Figma</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://kondrashov-m.ru/"><img src="art/site.jpg" width="100%" alt="Зимняя версия сайта kondrashov-m.ru"></a>
