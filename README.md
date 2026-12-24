@@ -1,13 +1,9 @@
 <table>
 <tr><td align="center">
-<a href="https://kondrashov-m.ru/"><img src="art/moscow.svg" width="100%" alt="Миша Кондрашов · веб-разработка и автоматизация"></a><br><br>
+<a href="https://kondrashov-m.ru/"><img src="art/moscow.svg?v=2" width="100%" alt="Миша Кондрашов · веб-разработка и автоматизация"></a><br><br>
 Добро пожаловать на мой GitHub! Я делаю сайты, утилиты и многое другое...<br><br>
-<a href="https://kondrashov-m.ru/"><img src="art/portfolio.svg" alt="Портфолио" width="25%"></a>&nbsp; <a href="https://github.com/kondrashov-m/resume"><img src="art/resume.svg" alt="Резюме" width="25%"></a>&nbsp; <a href="https://t.me/mikondra"><img src="art/telegram.svg" alt="Telegram" width="25%"></a>
+<a href="https://kondrashov-m.ru/"><img src="art/portfolio.svg" alt="Портфолио" width="27%"></a>&nbsp; <a href="https://github.com/kondrashov-m/resume"><img src="art/resume.svg" alt="Резюме" width="27%"></a>&nbsp; <a href="https://t.me/mikondra"><img src="art/telegram.svg" alt="Telegram" width="27%"></a>
 </td></tr>
-<tr>
-<td align="center"><a href="https://github.com/kondrashov-m/kondrashov-m/tree/main/art/portal"><img src="art/btn-shots.svg" alt="6 скриншотов" width="140" align="absmiddle"></a> <a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><img src="art/btn-figma.svg" alt="Макет в Figma" width="140" align="absmiddle"></a></td>
-<td align="center"><a href="https://kondrashov-m.ru/"><img src="art/btn-site.svg" alt="Открыть сайт" width="140" align="absmiddle"></a> <a href="https://github.com/kondrashov-m/kondrashov-m_official_site"><img src="art/btn-code.svg" alt="Код сайта" width="140" align="absmiddle"></a></td>
-</tr>
 </table>
 
 <table>
@@ -22,6 +18,10 @@
 <br><br><b>kondrashov-m.ru</b><br>
 Мой сайт с машиной времени и архивом старых версий.
 </td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/kondrashov-m/kondrashov-m/tree/main/art/portal"><img src="art/btn-shots.svg" alt="6 скриншотов" width="140" align="absmiddle"></a> <a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><img src="art/btn-figma.svg" alt="Макет в Figma" width="140" align="absmiddle"></a></td>
+<td align="center"><a href="https://kondrashov-m.ru/"><img src="art/btn-site.svg" alt="Открыть сайт" width="140" align="absmiddle"></a> <a href="https://github.com/kondrashov-m/kondrashov-m_official_site"><img src="art/btn-code.svg" alt="Код сайта" width="140" align="absmiddle"></a></td>
 </tr>
 </table>
 
