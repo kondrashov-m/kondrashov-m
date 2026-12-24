@@ -1,6 +1,6 @@
 <a href="https://kondrashov-m.ru/"><img src="art/moscow.svg" width="100%" alt="Миша Кондрашов · Москва · веб-разработка и автоматизация"></a>
 
-Привет! Делаю сайты и пишу утилиты для Windows. Начинал с гонок на Unity.
+Добро пожаловать на мой GitHub! Я делаю сайты, утилиты и многое другое...
 
 <p align="center"><a href="https://kondrashov-m.ru/"><img src="art/portfolio.svg" alt="Портфолио" width="29%"></a>&nbsp; <a href="https://github.com/kondrashov-m/resume"><img src="art/resume.svg" alt="Резюме" width="29%"></a>&nbsp; <a href="https://t.me/mikondra"><img src="art/telegram.svg" alt="Telegram" width="29%"></a></p>
 
@@ -39,13 +39,5 @@
 </table>
 <!-- activity:end -->
 
-<details>
-<summary>А что было до этого?</summary>
-
-В 2018-м я делал одиночные гонки #AUTODRIFT на Unity. Через два года взялся за свою соцсеть «Коннект». Кроме чата и фотографий, туда как-то поместились радио и игры. В 2022-м «Коннект» занял первое место на городских соревнованиях.
-
-[![Старая заставка профиля](Intro.gif)](https://kondrashov-m.ru/graveyard.html)
 
 [Заглянуть на кладбище проектов →](https://kondrashov-m.ru/graveyard.html)
-
-</details>
