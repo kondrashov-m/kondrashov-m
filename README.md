@@ -24,12 +24,7 @@
 [**BINDER**](https://github.com/kondrashov-m/binder-kondrashov-m)　Таймеры заявок и горячие клавиши для Service Desk.<br>
 [**Акустическая диагностика**](https://github.com/kondrashov-m/audio_diagnostic)　Как распознать неисправность автомобиля по звуку.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,py,cs,docker&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,py,cs,docker&amp;theme=light" width="328" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Python, C#, Docker">
-</picture>
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,py,cs,docker" width="328" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Python, C#, Docker">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/activity-dark.svg">
