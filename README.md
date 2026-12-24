@@ -1,28 +1,33 @@
-<a href="https://kondrashov-m.ru/"><img src="art/moscow.svg" width="100%" alt="Миша Кондрашов · Москва · веб-разработка и автоматизация"></a>
-
-Добро пожаловать на мой GitHub! Я делаю сайты, утилиты и многое другое...
-
-<p align="center"><a href="https://kondrashov-m.ru/"><img src="art/portfolio.svg" alt="Портфолио" width="29%"></a>&nbsp; <a href="https://github.com/kondrashov-m/resume"><img src="art/resume.svg" alt="Резюме" width="29%"></a>&nbsp; <a href="https://t.me/mikondra"><img src="art/telegram.svg" alt="Telegram" width="29%"></a></p>
+<table>
+<tr><td align="center">
+<a href="https://kondrashov-m.ru/"><img src="art/moscow.svg" width="100%" alt="Миша Кондрашов · веб-разработка и автоматизация"></a><br><br>
+Добро пожаловать на мой GitHub! Я делаю сайты, утилиты и многое другое...<br><br>
+<a href="https://kondrashov-m.ru/"><img src="art/portfolio.svg" alt="Портфолио" width="25%"></a>&nbsp; <a href="https://github.com/kondrashov-m/resume"><img src="art/resume.svg" alt="Резюме" width="25%"></a>&nbsp; <a href="https://t.me/mikondra"><img src="art/telegram.svg" alt="Telegram" width="25%"></a>
+</td></tr>
+<tr>
+<td align="center"><a href="https://github.com/kondrashov-m/kondrashov-m/tree/main/art/portal"><img src="art/btn-shots.svg" alt="6 скриншотов" width="140" align="absmiddle"></a> <a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><img src="art/btn-figma.svg" alt="Макет в Figma" width="140" align="absmiddle"></a></td>
+<td align="center"><a href="https://kondrashov-m.ru/"><img src="art/btn-site.svg" alt="Открыть сайт" width="140" align="absmiddle"></a> <a href="https://github.com/kondrashov-m/kondrashov-m_official_site"><img src="art/btn-code.svg" alt="Код сайта" width="140" align="absmiddle"></a></td>
+</tr>
+</table>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><img src="art/portal/requiem.jpg" width="100%" alt="Главная портала A Plague Tale: Requiem"></a>
-<br><br><a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f"><b>Портал A Plague Tale: Requiem ↗</b></a><br>
-Дизайн сайта об игре, её героях и сюжете.<br><br>
-<a href="https://github.com/kondrashov-m/kondrashov-m/tree/main/art/portal">6 скриншотов</a> · <a href="https://www.figma.com/design/WWyNGrMwm7IrOaJkiXIzHn/Дизайн-Портал-A-Plague-Tale-%7C-kondrashov-m?node-id=0-1&amp;p=f">Макет в Figma</a>
+<br><br><b>Портал A Plague Tale: Requiem</b><br>
+Дизайн сайта об игре, её героях и сюжете.
 </td>
 <td width="50%" valign="top">
 <a href="https://kondrashov-m.ru/"><img src="art/site.jpg" width="100%" alt="Зимняя версия сайта kondrashov-m.ru"></a>
-<br><br><a href="https://kondrashov-m.ru/"><b>kondrashov-m.ru ↗</b></a><br>
-Мой сайт с машиной времени и архивом старых версий.<br><br>
-<a href="https://github.com/kondrashov-m/kondrashov-m_official_site">Код сайта</a>
+<br><br><b>kondrashov-m.ru</b><br>
+Мой сайт с машиной времени и архивом старых версий.
 </td>
 </tr>
 </table>
 
-[**BINDER**](https://github.com/kondrashov-m/binder-kondrashov-m)　Таймеры заявок и горячие клавиши для Service Desk.<br>
-[**Акустическая диагностика**](https://github.com/kondrashov-m/audio_diagnostic)　Как распознать неисправность автомобиля по звуку.
+<a href="https://github.com/kondrashov-m/binder-kondrashov-m"><img src="art/btn-binder.svg" width="98" align="absmiddle" alt="BINDER"></a>　Таймеры заявок и горячие клавиши для Service Desk.
+
+<a href="https://github.com/kondrashov-m/audio_diagnostic"><img src="art/btn-audio.svg" width="222" align="absmiddle" alt="Акустическая диагностика"></a>　Как распознать неисправность автомобиля по звуку.
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,py,cs,docker" width="328" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Python, C#, Docker">
 
@@ -40,4 +45,4 @@
 <!-- activity:end -->
 
 
-[Заглянуть на кладбище проектов →](https://kondrashov-m.ru/graveyard.html)
+<a href="https://kondrashov-m.ru/graveyard.html"><img src="art/btn-archive.svg" alt="Заглянуть на кладбище проектов →" width="306" align="absmiddle"></a>

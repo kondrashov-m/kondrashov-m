@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="32" viewBox="0 0 222 32">
+<defs><linearGradient id="b" x2=".94" y2="1"><stop stop-color="#183a57"/><stop offset="1" stop-color="#102237"/></linearGradient></defs>
+<rect x=".5" y=".5" width="221" height="31" rx="8" fill="url(#b)" stroke="#477fa2"/>
+<path transform="translate(10 8) scale(.67)" d="M2 11v2M6 7v10M10 3v18M14 9v6M18 6v12M22 11v2" stroke="#86e1ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="123.0" y="20.6" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#eef8ff">Акустическая диагностика</text></svg>

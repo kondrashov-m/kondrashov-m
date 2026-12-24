@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="32" viewBox="0 0 140 32">
+<defs><linearGradient id="b" x2=".94" y2="1"><stop stop-color="#183a57"/><stop offset="1" stop-color="#102237"/></linearGradient></defs>
+<rect x=".5" y=".5" width="139" height="31" rx="8" fill="url(#b)" stroke="#477fa2"/>
+<path transform="translate(10 8) scale(.67)" d="M2 4h20v16H2zM2 17l6-6 5 5 3-3 6 6M16 9h.1" stroke="#86e1ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.0" y="20.6" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#eef8ff">6 скриншотов</text></svg>

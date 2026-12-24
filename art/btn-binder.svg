@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="32" viewBox="0 0 98 32">
+<defs><linearGradient id="b" x2=".94" y2="1"><stop stop-color="#183a57"/><stop offset="1" stop-color="#102237"/></linearGradient></defs>
+<rect x=".5" y=".5" width="97" height="31" rx="8" fill="url(#b)" stroke="#477fa2"/>
+<path transform="translate(10 8) scale(.67)" d="M3 5h18v14H3zM7 9h.2M12 9h.2M17 9h.2M7 14h10" stroke="#86e1ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.0" y="20.6" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" fill="#eef8ff">BINDER</text></svg>
